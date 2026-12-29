@@ -3,6 +3,7 @@ layout: main
 title: FlyTEC
 permalink: /flytec/
 portfolio_search: true
+tags: [FlyTEC, DBF-ZC, ICMTC, UAVs, Control Systems, Leadership]
 description: My work as FlyTEC-ZC co-founder and president, supervising seven Design–Build–Fly teams and leading the controls team for ICMTC 2026.
 ---
 <article class="article-page wrap-content bio ft">
@@ -11,6 +12,11 @@ description: My work as FlyTEC-ZC co-founder and president, supervising seven De
     <h1>FlyTEC-ZC</h1>
     <p class="bio-lead">I co-founded FlyTEC at Zewail City to give students a place to design, build and fly their own aircraft.</p>
     <p>I supervise seven teams in our Design–Build–Fly program. I also manage the club budget, arrange lab access and buy components for the teams.</p>
+    <nav class="chips" aria-label="FlyTEC tags">
+      {% for tag in page.tags %}
+        <a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>
+      {% endfor %}
+    </nav>
     <figure class="ft-cover">
       <img src="/assets/img/flytec-field.jpg" width="753" height="502" alt="FlyTEC members checking the fixed-wing aircraft together on the airfield">
       <figcaption>Our team preparing the aircraft for the ICMTC 2026 Fixed Wing Challenge.</figcaption>
@@ -42,7 +48,7 @@ description: My work as FlyTEC-ZC co-founder and president, supervising seven De
   <p>I launched <a href="https://flytec.pybasetech.com/dbf-zc">DBF-ZC</a>, our internal aircraft design competition. More than 50 students expressed interest. I set the timeline, review each team’s progress and coordinate the transition from design reviews to lab work.</p>
   <ol class="ft-timeline" aria-label="DBF-ZC program stages">
     <li><strong>Recruitment</strong>We formed seven teams of four students, each team responsible for one aircraft.</li>
-    <li><strong>Technical training</strong>Club members produced over 40 videos covering aerodynamics, stability and flight dynamics, airframes, propulsion and manufacturing. The videos are unlisted on YouTube, so viewers need a direct link to a video or playlist.</li>
+    <li><strong>Technical training</strong>Club members produced over 40 videos covering aerodynamics, stability and flight dynamics, airframes, propulsion and manufacturing. The videos are unlisted on YouTube, so viewers need a direct link to a video or playlist. <a href="mailto:{{ site.social-email | escape }}?subject=FlyTEC%20DBF-ZC%20playlist%20access%20request&amp;body=Hi%20Abdelrahman%2C%0D%0A%0D%0ACould%20you%20please%20share%20the%20links%20to%20the%20FlyTEC%20DBF-ZC%20training%20playlists%3F%0D%0A%0D%0AThank%20you%21" aria-label="Request access to the DBF-ZC training playlists by email">Request access</a></li>
     <li><strong>Concept selection</strong>Teams compared aircraft configurations, estimated takeoff weight and calculated initial wing area.</li>
     <li><strong>Preliminary design</strong>Students used XFLR5 to evaluate airfoils and stability, then selected motors, propellers and batteries.</li>
     <li><strong>Detailed design</strong>Teams refined their CAD models and submitted design reports for review.</li>

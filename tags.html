@@ -4,15 +4,30 @@ title: Tags
 permalink: /tags/
 ---
 <h1>Tags</h1>
-{% assign groups = site.tags | sort %}
+{% comment %}Include standalone portfolio pages alongside Jekyll posts.{% endcomment %}
+{% assign features = site.pages | where: 'portfolio_search', true %}
+{% assign items = site.posts | concat: features %}
+{% assign labels = '' | split: ',' %}
+{% for item in items %}
+  {% if item.tags %}{% assign labels = labels | concat: item.tags %}{% endif %}
+{% endfor %}
+{% assign labels = labels | uniq | sort %}
 <div class="chips">
-{% for group in groups %}
-  <a href="#{{ group[0] | slugify }}">{{ group[0] }} · {{ group[1] | size }}</a>
+{% for tag in labels %}
+  {% assign count = 0 %}
+  {% for item in items %}
+    {% if item.tags contains tag %}{% assign count = count | plus: 1 %}{% endif %}
+  {% endfor %}
+  <a href="#{{ tag | slugify }}">{{ tag | escape }} · {{ count }}</a>
 {% endfor %}
 </div>
-{% for group in groups %}
-<section id="{{ group[0] | slugify }}">
-  <h2>{{ group[0] }}</h2>
-  {% for item in group[1] %}<p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>{% endfor %}
+{% for tag in labels %}
+<section id="{{ tag | slugify }}">
+  <h2>{{ tag | escape }}</h2>
+  {% for item in items %}
+    {% if item.tags contains tag %}
+      <p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>
+    {% endif %}
+  {% endfor %}
 </section>
 {% endfor %}
