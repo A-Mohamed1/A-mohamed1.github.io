@@ -15,7 +15,7 @@
     a.href = $(".profile nav a:last-child").getAttribute("href") + "#" + tag.id;
     a.textContent = tag.label;
     a.title = tag.count + " projects";
-    $("#popular").append(a);
+    $("#popular")?.append(a);
   }
 
   const input = $(".search input"),
@@ -37,7 +37,11 @@
     if (!q) return;
     for (const post of posts) {
       const { title, url } = post.dataset;
-      const body = Array.from(post.children, (n) => n.textContent).join(" ");
+      const body = Array.from(post.children, (n) => n.textContent)
+        .join(" ")
+        .replace(/{[%{].*?[%}]}/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
       const index = body.toLowerCase().indexOf(q);
       if (index < 0 && !title.toLowerCase().includes(q)) continue;
       const a = document.createElement("a");
@@ -85,8 +89,31 @@
       if (!e.target.closest(".search")) results.hidden = true;
     });
 
+  const filters = $(".filters");
+  if (filters) {
+    const cards = all(".card[data-discipline]");
+    const {discipline, tool} = filters.elements;
+    function updateProjects() {
+      let count = 0;
+      for (const card of cards) {
+        const data = card.dataset;
+        card.hidden = (discipline.value && data.discipline !== discipline.value) ||
+          (tool.value && !data.tools.split("|").includes(tool.value));
+        if (!card.hidden) count++;
+      }
+      filters.querySelector("output").textContent = count
+        ? count + " of " + cards.length + " projects"
+        : "No projects match both filters. Try changing one or reset the filters.";
+    }
+    filters.hidden = false;
+    filters.addEventListener("change", updateProjects);
+    filters.addEventListener("reset", () => requestAnimationFrame(updateProjects));
+    window.addEventListener("pageshow", updateProjects);
+    updateProjects();
+  }
+
   const toc = $("#toc");
-  const headings = all(".wrap-content h2,.wrap-content h3");
+  const headings = toc ? all(".wrap-content h2,.wrap-content h3") : [];
   if (headings.length) {
     toc.hidden = false;
     $("#discover").hidden = true;

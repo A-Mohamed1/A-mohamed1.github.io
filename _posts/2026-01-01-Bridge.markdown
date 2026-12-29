@@ -1,5 +1,7 @@
 ---
 layout: post
+discipline: Structures
+tools: [MATLAB]
 updated: "2026-01-24T20:52Z"
 title: Phase Two Bridge Final Design
 date: 2026-01-01 00:00:00 +0300
@@ -16,8 +18,8 @@ This project involved the design, fabrication, and structural analysis of a ligh
 
 - **Truss Type:** Pratt truss configuration, efficient for tension-dominated lower members.
 - **Materials:** Constructed using tongue depressors as structural members.
-- **Dimensions:** Main span \(0.40\,\mathrm{m}\), height \(0.12\,\mathrm{m}\), depth \(0.12\,\mathrm{m}\).
-- **Physical Weight:** \(0.220\,\mathrm{kg}\).
+- **Dimensions:** Main span $$0.40\,\mathrm{m}$$, height $$0.12\,\mathrm{m}$$, depth $$0.12\,\mathrm{m}$$.
+- **Physical Weight:** $$0.220\,\mathrm{kg}$$.
 
 ### Technical Methodology and Analysis
 
@@ -54,8 +56,8 @@ $$
 
 Internal forces in the Pratt truss:
 
-- **Compression Members:** \(F_{\text{top\_chord}} = 100.0\,\mathrm{units} \,(\mathrm{C})\)  
-- **Tension Members:** \(F_{\text{bottom\_chord}} = 50.0\,\mathrm{units} \,(\mathrm{T})\)  
+- **Compression Members:** $$F_{\text{top\_chord}} = 100.0\,\mathrm{units} \,(\mathrm{C})$$  
+- **Tension Members:** $$F_{\text{bottom\_chord}} = 50.0\,\mathrm{units} \,(\mathrm{T})$$  
 
 ![Member Force Analysis]({{ '/assets/img/Member-force-analysis.png' | prepend: site.baseurl }} "Member Force Analysis")
 
@@ -76,8 +78,3 @@ You can access the full documentation [here](https://drive.google.com/file/d/1m-
 ![Member Force Analysis]({{ '/assets/img/real-Bridge.png' | prepend: site.baseurl }})
 
 ---
-
-<!-- MathJax Integration for LaTeX -->
-<script type="text/javascript" id="MathJax-script" async
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
-</script>

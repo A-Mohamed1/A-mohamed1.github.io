@@ -1,5 +1,10 @@
 ---
 layout: post
+discipline: Flight control
+tools: [MATLAB, Simulink]
+featured: 1
+short_title: Aircraft pitch control
+highlight: I used root locus to tune a PID controller for longitudinal motion.
 updated: "2026-01-24T21:24Z"
 title: Aircraft Pitch Control System Design and Analysis
 date: 2026-01-01 00:00:00 +0300
@@ -11,7 +16,7 @@ tags: [Control Systems, Aircraft, PID, MATLAB, SIMULINK]
 
 ## Project Overview: Aircraft Pitch Control System
 
-This project focuses on the modeling, stability analysis, and control system design for an aircraft's longitudinal dynamics. The goal is to regulate the pitch angle (\(\theta\)) via elevator deflection (\(\delta_e\)) using a PID controller to ensure flight stability and precise maneuverability.
+This project focuses on the modeling, stability analysis, and control system design for an aircraft's longitudinal dynamics. The goal is to regulate the pitch angle ($$\theta$$) via elevator deflection ($$\delta_e$$) using a PID controller to ensure flight stability and precise maneuverability.
 
 ### System Modeling and Properties
 
@@ -19,9 +24,11 @@ The aircraft’s motion is governed by linearized differential equations derived
 
 - **Transfer Function:** Open-loop dynamics modeled as a third-order system relating pitch angle to elevator input.  
 - **Stability Analysis:** Characteristic roots:  
+
 $$
 s = -0.3695 \pm 0.88598i, \quad s = 0
-$$  
+$$
+
 The root at the origin indicates **marginal stability**, requiring feedback control.
 
 ![Aircraft State-Space Representation]({{ '/assets/img/aircraft-state-space.png' | prepend: site.baseurl }} "Aircraft State-Space Representation")
@@ -35,8 +42,8 @@ The root at the origin indicates **marginal stability**, requiring feedback cont
 
 ## Key Performance Results
 
-- **System Response:** Closed-loop system stabilizes from initially unstable open-loop behavior.  
-- **Robustness:** Phase margin of 74°, ensuring stability against disturbances.  
+- **System Response:** Feedback stabilizes the pitch response of the model, which has an open-loop pole at the origin.  
+- **Robustness:** The reported phase margin is 74°.  
 - **PID Gains:** Achieved target pitch with minimal overshoot and smooth settling.
 
 ---
@@ -45,15 +52,15 @@ The root at the origin indicates **marginal stability**, requiring feedback cont
 
 ### 1. System Transfer Function
 
-Open-loop longitudinal pitch dynamics:
+The open-loop transfer function maps elevator deflection to pitch angle under zero initial conditions.
 
 $$
-P(s) = \frac{\Delta(s)}{\Theta(s)} = \frac{1.151 s + 0.1774}{s^3 + 0.739 s^2 + 0.9215 s}
+P(s) = \frac{\Theta(s)}{\Delta_e(s)} = \frac{1.151 s + 0.1774}{s^3 + 0.739 s^2 + 0.9215 s}
 $$
 
 ### 2. State-Space Representation
 
-State variables: \(\alpha\) (angle of attack), \(q\) (pitch rate), \(\theta\) (pitch angle).  
+State variables: $$\alpha$$ (angle of attack), $$q$$ (pitch rate), $$\theta$$ (pitch angle).  
 
 $$
 \begin{bmatrix}
@@ -76,18 +83,18 @@ $$
 
 ### 3. PID Controller Parameters
 
-Final tuned gains:
+The reported gains are
 
-- \(K_p = 5.1504\)  
-- \(K_i = 1.74\)  
-- \(K_d = 2.908\)
+$$
+K_p = 5.1504, \quad K_i = 1.74, \quad K_d = 2.908
+$$
 
 ### 4. Compensator Form
 
-The PID controller:
+In parallel form, the PID controller uses the three gains listed above.
 
 $$
-C(s) = 1.7476 \times \frac{(1 + 0.78 s)(1 + 2.2 s)}{s}
+C(s) = K_p + \frac{K_i}{s} + K_d s
 $$
 
 ---
@@ -97,9 +104,3 @@ $$
 Access the full documentation [here](https://drive.google.com/file/d/1GDOFiDnho0Jw0b6J-o8oO96DrKuwphhD/view?usp=drive_link).
 
 ---
-
-<!-- MathJax Integration for LaTeX -->
-<script type="text/javascript" id="MathJax-script" async
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
-</script>
-

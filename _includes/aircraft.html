@@ -1,0 +1,44 @@
+<svg class="airframe" viewBox="0 0 440 345" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="22" height="22">
+      <path d="M22 0H0V22" fill="none" stroke="currentColor" opacity=".14" stroke-width=".7"/>
+    </pattern>
+    <linearGradient id="wing-fill" x2="0" y2="1">
+      <stop stop-color="currentColor" stop-opacity=".24"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity=".035"/>
+    </linearGradient>
+    <g id="half">
+      <path d="M12 112 181 130Q195 132 195 142V162Q195 169 184 169L12 187Z" fill="url(#wing-fill)"/>
+      <path d="M13 128 194 142M13 165 195 155M68 181V161M171 170V156M13 174 68 171"/>
+      <g opacity=".45" stroke-width=".85">
+        {% for n in (1..15) %}
+        {% assign pos = n | times: 11 | plus: 12 %}
+        <path d="M{{ pos }} {{ n | times: 1.15 | plus: 112 }}V{{ n | times: -1.15 | plus: 165 }}"/>
+        {% endfor %}
+      </g>
+      <path d="M6 274 62 289Q69 291 69 295V306H6Z" fill="url(#wing-fill)"/>
+      <path d="M6 296H69M27 296V306M60 296V306"/>
+      <path d="M10 121 7 81 4 64M10 181 4 269" stroke-dasharray="3 3"/>
+      <path d="M3 55Q12 50 59 54Q67 55 59 56L5 58"/>
+    </g>
+  </defs>
+  <rect width="440" height="345" fill="url(#grid)"/>
+  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+    <g opacity=".4">
+      <circle cx="220" cy="172" r="150" stroke-dasharray="2 5"/>
+      <circle cx="220" cy="172" r="115"/>
+      <path d="M12 172H428M220 4V340" stroke-dasharray="9 7"/>
+      <path d="M16 30V16H30M410 16H424V30M16 315V329H30M410 329H424V315"/>
+    </g>
+    <g transform="translate(220 172) rotate(30) translate(0 -177)">
+      <path d="M0 12V333M-213 150H213" stroke-dasharray="6 5" opacity=".55"/>
+      <use href="#half"/><use href="#half" transform="scale(-1 1)"/>
+      <path d="M0 43Q-7 50-7 60L-13 88V168L-5 282V305L0 318 5 305 5 282 13 168V88L7 60Q7 50 0 43Z" fill="url(#wing-fill)" stroke-width="1.65"/>
+      <path d="M-7 61H7M-12 86Q0 82 12 86M-13 112H13M-13 128H13M-13 164H13M-11 186H11M-5 274H5M0 257V318M-3 310 0 262 3 310Z"/>
+      <rect x="-8" y="92" width="16" height="15" rx="3"/>
+      <rect x="-7" y="134" width="14" height="22" rx="2"/>
+      <path d="M-187 107V82M187 107V82M-187 90H-22M187 90H22M-181 87L-187 90  -181 93M181 87L187 90 181 93" opacity=".65"/>
+      <circle cy="150" r="4" fill="currentColor"/>
+    </g>
+  </g>
+</svg>

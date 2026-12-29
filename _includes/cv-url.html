@@ -1,0 +1,10 @@
+{% comment %}Keep one PDF in /cv/. An empty folder hides all CV links.{% endcomment %}
+{% assign cv_url = nil %}
+{% for asset in site.static_files %}
+  {% assign folder = asset.path | split: '/' %}
+  {% assign extension = asset.extname | downcase %}
+  {% if folder[1] == 'cv' and folder.size == 3 and extension == '.pdf' %}
+    {% assign cv_url = asset.path | prepend: site.baseurl | uri_escape %}
+    {% break %}
+  {% endif %}
+{% endfor %}

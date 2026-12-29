@@ -16,6 +16,8 @@ pinned: true
     <div class="bio-links">
       <a href="mailto:s-abdelrahman.sayed@zewailcity.edu.eg">Email me</a>
       <a href="https://www.linkedin.com/in/abdelrahman-mohamed-15347b284/">LinkedIn</a>
+      <a href="/research/">Research</a>
+      <a href="/experience/">Experience</a>
       <a href="/projects/">View projects →</a>
     </div>
   </header>
