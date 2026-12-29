@@ -32,24 +32,10 @@ pinned: true
     <p>I used simulations and laboratory tests to study how changing the geometry of the electrodes affected plasma actuator performance.</p>
   </div>
 
-  <h2 id="flight-controls">ICMTC competition</h2>
-  <p class="bio-meta">March–July 2026 · Control Team Leader and Vice Team Leader</p>
-  <p>My team and I mapped out the steps needed to prepare our fixed-wing UAV for autonomous flight. We studied how to configure PX4 on a Pixhawk flight controller, connect the sensors and set up telemetry.</p>
-  <p>As vice team leader, I also helped coordinate deadlines across the aerodynamics, structures, propulsion, avionics and control teams.</p>
-
-  <h2 id="leadership">Leading FlyTEC</h2>
-  <p class="bio-meta">President · February 2026–present</p>
-  <p>I lead <a href="https://flytec.pybasetech.com/">FlyTEC</a>, a student aerospace club with more than 20 active members. I work with the executive board to plan projects, coordinate with sponsors and university staff, and manage a budget of more than EGP 250,000.</p>
-
-  <h3 id="dbf">Design–Build–Fly at Zewail City</h3>
-  <p>I launched and now lead <a href="https://flytec.pybasetech.com/dbf-zc">DBF-ZC</a>, FlyTEC’s internal aircraft design and flight competition. More than 50 students expressed interest. I supervise <strong>28 students across seven teams</strong>, each responsible for designing and building its own aircraft.</p>
-  <p>Our members produced <a href="https://www.youtube.com/channel/UC0lH7DRvbVcerpO7fU2woCw/playlists">more than 40 training videos</a> on aerodynamics, stability and flight dynamics, airframe design, propulsion and manufacturing. Students practiced aircraft design in XFLR5, then worked in teams to develop and submit their designs for review. In November 2026, the teams moved into the lab to manufacture and assemble their aircraft.</p>
-  <ul class="bio-duties">
-    <li><strong>Team supervision.</strong> I set the program timeline, define milestones for each phase and review each team’s progress from design through assembly and preparation for flight testing.</li>
-    <li><strong>Lab management.</strong> I manage the teams’ lab schedule, arrange access and supervision with university staff, and coordinate fabrication requests with the lab engineers.</li>
-    <li><strong>Finance and procurement.</strong> I manage the program budget, track spending and purchase aircraft components. I prepare the required paperwork and follow up with the university’s Procurement Department on orders and approvals.</li>
-  </ul>
-  <p class="bio-event">We’re planning the <a href="https://flytec.pybasetech.com/fly-off">DBF-ZC Fly-Off &amp; Airshow</a> for <strong>March 2027</strong>, subject to flight clearance. The program will feature student flight demonstrations at Zewail City, guest talks and an awards ceremony.</p>
+  <h2 id="leadership">FlyTEC-ZC</h2>
+  <p class="bio-meta">Co-Founder &amp; President · February 2026–present</p>
+  <p>I co-wrote FlyTEC’s bylaws and now supervise 28 students across seven Design–Build–Fly teams. I also led the control team and served as vice team leader for the 2026 ICMTC Fixed Wing Challenge.</p>
+  <a class="ft-link" href="/flytec/">View my FlyTEC experience →</a>
 
   <h2 id="industry-experience">Industry experience</h2>
   <div class="bio-entry">
