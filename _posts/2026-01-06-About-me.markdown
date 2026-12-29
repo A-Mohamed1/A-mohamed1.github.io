@@ -1,27 +1,75 @@
 ---
-layout: post
-updated: "2026-01-25T11:07Z"
+layout: main
+updated: "2026-12-29T15:45Z"
 title: "About Me"
 date: 2026-01-06 13:32:20 +0300
-description: About my experience and background
+description: Abdelrahman Mohamed Sayed studies aerospace engineering at Zewail City and works on flight dynamics, UAV control and propeller fault detection.
 pinned: true
 ---
 
-• Instructor (Part-Time) – Mindvalley 07/2023 – 09/2023 | 07/2025 – 11/2025
-Taught programming and robotics courses including Python, C++, LEGO EV3, WeDo, App Inventor, and Scratch, delivering hands-on learning experiences and adapting technical concepts for different age groups.
+<article class="wrap-content bio">
+  <header>
+    <p class="bio-label">Aerospace engineering · Zewail City</p>
+    <h1>Abdelrahman Mohamed Sayed</h1>
+    <p class="bio-lead">I study how aircraft respond to control inputs and what their sensors can tell us when something goes wrong.</p>
+    <p>I’m completing my B.Sc. in Aerospace Engineering at the University of Science and Technology at Zewail City, Egypt. I expect to graduate in July 2027 and plan to pursue graduate research in flight dynamics and control.</p>
+    <div class="bio-links">
+      <a href="mailto:s-abdelrahman.sayed@zewailcity.edu.eg">Email me</a>
+      <a href="https://www.linkedin.com/in/abdelrahman-mohamed-15347b284/">LinkedIn</a>
+      <a href="/projects/">View projects →</a>
+    </div>
+  </header>
 
-• Junior Teaching Assistant – University of Science and Technology at Zewail City, summer 2023 
-Supported Python programming courses by assisting students with problem-solving, code debugging, and foundational programming concepts.
+  <h2 id="research">Research</h2>
+  <div class="bio-entry">
+    <p class="bio-meta">July–August 2026 · NUST, Islamabad, Pakistan</p>
+    <h3>Detecting propeller faults from sensor data</h3>
+    <p>During a research internship at the National University of Sciences and Technology, I investigated whether a quadrotor’s inertial sensors could reveal a propeller fault. I implemented a bidirectional long short-term memory (BiLSTM) model to detect and classify faults from sequences of inertial measurement unit (IMU) readings.</p>
+  </div>
+  <div class="bio-entry">
+    <p class="bio-meta">August–September 2025 · Zewail City</p>
+    <h3>Plasma actuators for aerodynamic flow control</h3>
+    <p>I used simulations and laboratory tests to study how changing the geometry of the electrodes affected plasma actuator performance.</p>
+  </div>
 
-• Contributor & Team Leader – NASA Space Apps Challenge (Cairo, 2024)
-Led a multidisciplinary team in developing an interactive educational website visualizing the solar system, and served as the video editor responsible for presenting the project effectively.
-[View website](https://rozenverse.netlify.app/)
+  <h2 id="leadership">FlyTEC-ZC</h2>
+  <p class="bio-meta">Co-Founder &amp; President · February 2026–present</p>
+  <p>I co-wrote FlyTEC’s bylaws and now supervise 28 students across seven Design–Build–Fly teams. I also led the control team and served as vice team leader for the 2026 ICMTC Fixed Wing Challenge.</p>
+  <a class="ft-link" href="/flytec/">View my FlyTEC experience →</a>
 
-• Research Participant – Plasma Actuators and Flow Control 08/2025 – 09/2025 
-Conducted experimental and computational research on plasma-based flow control for aerodynamic applications, investigating electrode geometries and optimizing actuator performance through simulations and laboratory testing.
+  <h2 id="industry-experience">Industry experience</h2>
+  <div class="bio-entry">
+    <p class="bio-meta">July–September 2025 · Fire Division</p>
+    <h3>Engineering Intern · Alliance International Group</h3>
+    <ul class="bio-duties">
+      <li>I assisted with technical operations and logistics for fire protection systems and equipment.</li>
+      <li>I prepared technical data sheets for pressure-reducing valves, pressure relief valves, post indicator valves and Y-strainers.</li>
+    </ul>
+  </div>
 
-• Engineering Intern – Alliance International Group (Fire Division)  07/2025 – 09/2025 
-Participated in technical and logistical operations related to fire protection systems and equipment, gaining exposure to real-world engineering practices and industry workflows.
+  <h2 id="projects">Selected projects</h2>
+  <ul class="bio-projects">
+    <li><strong>Medical delivery UAV</strong> — I designed and built an aircraft capable of releasing a 350 g medical payload. My work included modeling, stability analysis and manufacturing.</li>
+    <li><a href="/aircraft-pitch-system/">Aircraft pitch control →</a> I modeled the aircraft’s pitch response in MATLAB and Simulink and used root locus to tune a PID controller.</li>
+    <li><a href="/Wind-Turbine/">Wind turbine blade analysis →</a> I used ANSYS to study how aerodynamic loads affected blade stress, deformation and resonance risk.</li>
+  </ul>
 
-• Project Member – Robotics, Control, and UAV Projects 07/2025 – Present 
-Contributed to the design and development of a linear inverted pendulum for control system studies and collaborated on UAV design and integration, focusing on aerodynamics and propulsion systems.
+  <h2 id="teaching">Teaching and outreach</h2>
+  <ul class="bio-outreach">
+    <li>
+      <strong>NASA International Space Apps Challenge</strong>
+      <span class="bio-meta">Hackathon participant, team leader and video editor · Cairo, 2024</span>
+      I led a multidisciplinary team in building <a href="https://rozenverse.netlify.app/">RozenVerse</a>, an interactive guide to the solar system, and edited the video we used to present it.
+    </li>
+    <li>
+      <strong>Programming and robotics instructor · Mindvalley</strong>
+      <span class="bio-meta">Part-time · July–September 2023 and July–November 2025</span>
+      I taught young learners Python and C++ and guided them through hands-on robotics projects with LEGO EV3 and WeDo.
+    </li>
+    <li>
+      <strong>Junior teaching assistant · Zewail City</strong>
+      <span class="bio-meta">Introductory Python · Summer 2023</span>
+      I helped students break problems into steps, debug their code and understand core programming concepts.
+    </li>
+  </ul>
+</article>

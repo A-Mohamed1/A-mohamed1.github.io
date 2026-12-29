@@ -597,3 +597,136 @@ dialog::backdrop {
     width: 100%;
   }
 }
+
+/* About Me */
+.bio { line-height: 1.7; overflow-wrap: anywhere; }
+.bio header { border-bottom: 1px solid var(--line); padding-bottom: 28px; }
+.bio .bio-label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+.bio h1 { margin-bottom: 16px; }
+.bio-lead { font: 21px/1.48 Georgia, serif; margin: 0; }
+.bio-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; }
+.bio-links a { font-weight: 600; font-size: 14px; }
+.bio h2 { font-size: 27px; margin: 32px 0 15px; }
+.bio h3 { font: 600 18px/1.4 system-ui, sans-serif; margin: 6px 0; }
+.bio-meta { color: var(--soft); font-size: 14px; margin: 0; }
+.bio-entry { padding-left: 18px; border-left: 2px solid var(--line); margin-top: 20px; }
+.bio-entry p:last-child { margin: 6px 0 0; }
+.bio-projects { padding: 0; list-style: none; }
+.bio-projects li { border-top: 1px solid var(--line); padding: 15px 0; }
+.bio-projects a { font-weight: 600; }
+
+.bio-duties, .bio-outreach { padding-left: 1.25em; }
+.bio-duties li, .bio-outreach li { margin: 0 0 14px; padding-left: 4px; }
+.bio-duties li::marker, .bio-outreach li::marker { color: var(--accent); }
+.bio-outreach strong { display: block; }
+.bio-outreach .bio-meta { display: block; margin: 2px 0 6px; }
+
+/* FlyTEC */
+.ft-link {
+  display: inline-block;
+  border: 1px solid var(--line);
+  padding: 9px 15px;
+  border-radius: 9px;
+  background: var(--panel);
+  font-size: 14px;
+  font-weight: 600;
+}
+.ft-link:hover { border-color: var(--accent); text-decoration: none; }
+.ft header { padding-bottom: 0; border: none; }
+.ft h1 { font-size: clamp(38px, 4vw, 56px); margin-bottom: 12px; }
+.ft h3 { margin-top: 24px; }
+.ft figure { margin: 0; text-align: left; }
+.ft .ft-cover { margin-top: 22px; }
+.ft figure img { display: block; width: 100%; }
+.ft .ft-cover img {
+  aspect-ratio: 1.5;
+  border-radius: 14px;
+  max-height: none;
+}
+.ft figcaption { font-size: 13px; line-height: 1.5; margin: 8px 0 0; }
+.ft-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  background: var(--line);
+  gap: 1px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 24px 0 0;
+}
+.ft-numbers div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: end;
+  padding: 17px;
+  background: var(--panel);
+}
+.ft-numbers dt { font-size: 13px; color: var(--soft); }
+.ft-numbers dd {
+  margin: 0 0 4px;
+  color: var(--accent);
+  font: bold 30px/1.1 Georgia, serif;
+}
+.ft-numbers span { font: 600 13px system-ui, sans-serif; }
+.ft-roles p {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 12px;
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+.ft-timeline { list-style: none; padding: 0; margin: 26px 0 32px; counter-reset: phase; }
+.ft-timeline li {
+  position: relative;
+  padding: 0 0 22px 50px;
+  counter-increment: phase;
+}
+.ft-timeline li::before {
+  content: counter(phase, decimal-leading-zero);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font: 600 13px/32px system-ui, sans-serif;
+  text-align: center;
+  color: var(--accent);
+}
+.ft-timeline li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 32px;
+  bottom: 0;
+  border-left: 1px solid var(--line);
+}
+.ft-timeline .ft-planned::before { border-style: dashed; border-color: var(--accent); }
+.ft-timeline li:last-child { padding-bottom: 0; }
+.ft-timeline strong { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; }
+.ft-timeline small { color: var(--accent); font-weight: 500; }
+.ft-drawings { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+.ft-drawings img { height: clamp(130px, 13vw, 195px); }
+@media (max-width: 850px) {
+  .profile nav { flex-wrap: wrap; }
+}
+@media (max-width: 645px) {
+  .profile nav { gap: 2px; }
+  .profile nav a { padding: 0 4px; }
+  .ft-numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ft-numbers div { padding: 13px; }
+  .ft-numbers dd { font-size: 25px; }
+  .ft-drawings, .ft-roles p { grid-template-columns: 1fr; }
+  .ft-roles p { gap: 3px; }
+}
