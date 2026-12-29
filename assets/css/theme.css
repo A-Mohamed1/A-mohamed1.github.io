@@ -1,0 +1,61 @@
+#theme-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #d7e0ed;
+  background: #f4f7fc;
+  color: #263959;
+  cursor: pointer;
+}
+#theme-toggle svg { display: block; margin: auto; }
+#theme-toggle:hover { border-color: currentColor; }
+#theme-toggle:focus-visible { outline: 3px solid #478ce6; outline-offset: 2px; }
+#theme-toggle[aria-pressed="false"] .sun,
+#theme-toggle[aria-pressed="true"] .moon { display: none; }
+#theme-toggle[aria-pressed="true"] {
+  background: #25344a;
+  border-color: #425570;
+  color: #ffda87;
+}
+#theme-toggle[aria-pressed="true"]:hover { border-color: currentColor; }
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #192333;
+  --raised: #24344b;
+  --line: #43536b;
+  --link: #a5ceff;
+  --muted: #afbed2;
+}
+[data-theme="dark"] body { background: #101722; color: #dbe4f0; }
+[data-theme="dark"] :is(.sidebar, .post, .article-page, .blog-tags, .page-cover-image) {
+  background-color: var(--surface);
+}
+[data-theme="dark"] :is(h1, h2, h3, h4, h5, h6, .about .author-name, .contact .contact-title) {
+  color: #f3f7ff;
+}
+[data-theme="dark"] :is(a, .post .post-content .post-title a, .contact ul li a,
+  .page-footer .page-tag a, .page-footer .page-share a, .tags li a, .tag-list span a) {
+  color: var(--link);
+  border-color: var(--line);
+}
+[data-theme="dark"] :is(.page-date, .post-date, .post-words, blockquote, .copyright) {
+  color: var(--muted);
+}
+[data-theme="dark"] .about .author-name::after,
+[data-theme="dark"] .contact .contact-title::before,
+[data-theme="dark"] .contact .contact-title::after { background: var(--line); }
+[data-theme="dark"] :is(.page-footer, blockquote, table, table td, table th) {
+  border-color: var(--line);
+}
+[data-theme="dark"] :is(.page-footer .page-share a, .tags li a, table, pre, code) {
+  background: #111b2a;
+}
+[data-theme="dark"] :is(.page-footer .page-share a:hover, .tags li a:hover,
+  table tr:nth-child(even), table thead, table tfoot) { background: var(--raised); }
+[data-theme="dark"] .highlight,
+[data-theme="dark"] .highlight span { color: #dbe4f0; background: #111b2a; }

@@ -85,4 +85,44 @@
 	<link rel="stylesheet" href="{{ "/assets/fonts/font-awesome/css/font-awesome.min.css" | prepend: site.baseurl }}">
 	<!-- Styles -->
 	<link rel="stylesheet" href="{{ "/assets/css/main.css" | prepend: site.baseurl }}">
+  <link rel="stylesheet" href="{{ '/assets/css/theme.css' | prepend: site.baseurl }}">
+  <script>
+    // Apply the saved preference before the first paint.
+    (() => {
+      const root = document.documentElement;
+      const system = window.matchMedia('(prefers-color-scheme: dark)');
+      const key = 'portfolio-theme';
+      let choice;
+      try { choice = localStorage.getItem(key); } catch {}
+      const render = () => {
+        const dark = choice ? choice === 'dark' : system.matches;
+        root.dataset.theme = dark ? 'dark' : 'light';
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#101722' : '#263959';
+        const button = document.getElementById('theme-toggle');
+        if (button) {
+          button.setAttribute('aria-pressed', String(dark));
+          button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+        }
+      };
+      render();
+      document.addEventListener('DOMContentLoaded', () => {
+        const button = document.getElementById('theme-toggle');
+        if (!button) return;
+        render();
+        button.hidden = false;
+        button.addEventListener('click', () => {
+          choice = root.dataset.theme === 'dark' ? 'light' : 'dark';
+          render();
+          try { localStorage.setItem(key, choice); } catch {}
+        });
+      });
+      system.addEventListener('change', render);
+      window.addEventListener('pageshow', event => {
+        if (event.persisted) {
+          try { choice = localStorage.getItem(key); } catch {}
+          render();
+        }
+      });
+    })();
+  </script>
 </head>
