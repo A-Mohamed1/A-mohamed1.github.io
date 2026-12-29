@@ -1,27 +1,54 @@
 ---
-layout: post
-updated: "2026-01-25T11:07Z"
+layout: main
+updated: "2026-12-29T15:00Z"
 title: "About Me"
 date: 2026-01-06 13:32:20 +0300
-description: About my experience and background
+description: Abdelrahman Mohamed Sayed studies aerospace engineering at Zewail City and works on flight dynamics, UAV control and propeller fault detection.
 pinned: true
 ---
 
-• Instructor (Part-Time) – Mindvalley 07/2023 – 09/2023 | 07/2025 – 11/2025
-Taught programming and robotics courses including Python, C++, LEGO EV3, WeDo, App Inventor, and Scratch, delivering hands-on learning experiences and adapting technical concepts for different age groups.
+<article class="wrap-content bio">
+  <header>
+    <p class="bio-label">Aerospace engineering · Zewail City</p>
+    <h1>Abdelrahman Mohamed Sayed</h1>
+    <p class="bio-lead">I study how aircraft respond to control inputs and what their sensors can tell us when something goes wrong.</p>
+    <p>I’m completing my B.Sc. in Aerospace Engineering at the University of Science and Technology at Zewail City, Egypt. I expect to graduate in July 2027 and plan to pursue graduate research in flight dynamics and control.</p>
+    <div class="bio-links">
+      <a href="mailto:s-abdelrahman.sayed@zewailcity.edu.eg">Email me</a>
+      <a href="https://www.linkedin.com/in/abdelrahman-mohamed-15347b284/">LinkedIn</a>
+      <a href="/projects/">View projects →</a>
+    </div>
+  </header>
 
-• Junior Teaching Assistant – University of Science and Technology at Zewail City, summer 2023 
-Supported Python programming courses by assisting students with problem-solving, code debugging, and foundational programming concepts.
+  <h2 id="research">Research</h2>
+  <div class="bio-entry">
+    <p class="bio-meta">July–August 2026 · NUST, Islamabad, Pakistan</p>
+    <h3>Detecting propeller faults from sensor data</h3>
+    <p>During a research internship at the National University of Sciences and Technology, I investigated whether a quadrotor’s inertial sensors could reveal a propeller fault. I implemented a bidirectional long short-term memory (BiLSTM) model to detect and classify faults from sequences of inertial measurement unit (IMU) readings.</p>
+  </div>
+  <div class="bio-entry">
+    <p class="bio-meta">August–September 2025 · Zewail City</p>
+    <h3>Plasma actuators for aerodynamic flow control</h3>
+    <p>I used simulations and laboratory tests to study how changing the geometry of the electrodes affected plasma actuator performance.</p>
+  </div>
 
-• Contributor & Team Leader – NASA Space Apps Challenge (Cairo, 2024)
-Led a multidisciplinary team in developing an interactive educational website visualizing the solar system, and served as the video editor responsible for presenting the project effectively.
-[View website](https://rozenverse.netlify.app/)
+  <h2 id="flight-controls">Flight controls</h2>
+  <p class="bio-meta">March–July 2026 · ICMTC competition</p>
+  <p>As control team leader for a fixed-wing UAV, I worked on the full path from controller design to flight testing. I tuned control algorithms, integrated the PX4 autopilot with Pixhawk hardware, sensors and telemetry, and helped the team troubleshoot during flight tests.</p>
+  <p>As vice team leader, I also coordinated milestones across aerodynamics, structures, propulsion, avionics and controls.</p>
 
-• Research Participant – Plasma Actuators and Flow Control 08/2025 – 09/2025 
-Conducted experimental and computational research on plasma-based flow control for aerodynamic applications, investigating electrode geometries and optimizing actuator performance through simulations and laboratory testing.
+  <h2 id="leadership">Leading FlyTEC</h2>
+  <p class="bio-meta">President · February 2026–present</p>
+  <p>I lead <a href="https://flytec.pybasetech.com/">FlyTEC</a>, a student aerospace club with more than 20 active members. I work with the executive board to plan projects, coordinate with sponsors and university staff, and manage a budget of more than EGP 250,000.</p>
+  <p>I started our internal Design–Build–Fly program to give students a way to take an aircraft from an initial design through manufacturing and testing. More than 50 engineering students expressed interest in the program.</p>
 
-• Engineering Intern – Alliance International Group (Fire Division)  07/2025 – 09/2025 
-Participated in technical and logistical operations related to fire protection systems and equipment, gaining exposure to real-world engineering practices and industry workflows.
+  <h2 id="projects">Selected projects</h2>
+  <ul class="bio-projects">
+    <li><strong>Medical delivery UAV</strong> — I designed and built an aircraft capable of releasing a 350 g medical payload. My work included modeling, stability analysis and manufacturing.</li>
+    <li><a href="/aircraft-pitch-system/">Aircraft pitch control →</a> I modeled the aircraft’s pitch response in MATLAB and Simulink and used root locus to tune a PID controller.</li>
+    <li><a href="/Wind-Turbine/">Wind turbine blade analysis →</a> I used ANSYS to study how aerodynamic loads affected blade stress, deformation and resonance risk.</li>
+  </ul>
 
-• Project Member – Robotics, Control, and UAV Projects 07/2025 – Present 
-Contributed to the design and development of a linear inverted pendulum for control system studies and collaborated on UAV design and integration, focusing on aerodynamics and propulsion systems.
+  <h2 id="teaching">Teaching and outreach</h2>
+  <p>I taught Python, C++ and robotics to young learners at Mindvalley and supported introductory Python classes as a junior teaching assistant at Zewail City. At the 2024 NASA Space Apps Challenge in Cairo, I led the team that built <a href="https://rozenverse.netlify.app/">Rozenverse</a>, an interactive guide to the solar system.</p>
+</article>

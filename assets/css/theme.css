@@ -597,3 +597,27 @@ dialog::backdrop {
     width: 100%;
   }
 }
+
+/* About Me */
+.bio { line-height: 1.7; overflow-wrap: anywhere; }
+.bio header { border-bottom: 1px solid var(--line); padding-bottom: 28px; }
+.bio .bio-label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+.bio h1 { margin-bottom: 16px; }
+.bio-lead { font: 21px/1.48 Georgia, serif; margin: 0; }
+.bio-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; }
+.bio-links a { font-weight: 600; font-size: 14px; }
+.bio h2 { font-size: 27px; margin: 32px 0 15px; }
+.bio h3 { font: 600 18px/1.4 system-ui, sans-serif; margin: 6px 0; }
+.bio-meta { color: var(--soft); font-size: 14px; margin: 0; }
+.bio-entry { padding-left: 18px; border-left: 2px solid var(--line); margin-top: 20px; }
+.bio-entry p:last-child { margin: 6px 0 0; }
+.bio-projects { padding: 0; list-style: none; }
+.bio-projects li { border-top: 1px solid var(--line); padding: 15px 0; }
+.bio-projects a { font-weight: 600; }
