@@ -32,10 +32,10 @@ pinned: true
     <p>I used simulations and laboratory tests to study how changing the geometry of the electrodes affected plasma actuator performance.</p>
   </div>
 
-  <h2 id="flight-controls">Flight controls</h2>
-  <p class="bio-meta">March–July 2026 · ICMTC competition</p>
-  <p>As control team leader for a fixed-wing UAV, I worked on the full path from controller design to flight testing. I tuned control algorithms, integrated the PX4 autopilot with Pixhawk hardware, sensors and telemetry, and helped the team troubleshoot during flight tests.</p>
-  <p>As vice team leader, I also coordinated milestones across aerodynamics, structures, propulsion, avionics and controls.</p>
+  <h2 id="flight-controls">ICMTC competition</h2>
+  <p class="bio-meta">March–July 2026 · Control Team Leader and Vice Team Leader</p>
+  <p>My team and I mapped out the steps needed to prepare our fixed-wing UAV for autonomous flight. We studied how to configure PX4 on a Pixhawk flight controller, connect the sensors and set up telemetry.</p>
+  <p>As vice team leader, I also helped coordinate deadlines across the aerodynamics, structures, propulsion, avionics and control teams.</p>
 
   <h2 id="leadership">Leading FlyTEC</h2>
   <p class="bio-meta">President · February 2026–present</p>
