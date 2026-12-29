@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: "2026-01-24T20:52Z"
 title: Phase Two Bridge Final Design
 date: 2026-01-01 00:00:00 +0300
 description: Design, fabrication, and analysis of a lightweight Pratt truss bridge with optimized strength-to-weight ratio.

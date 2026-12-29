@@ -1,0 +1,11 @@
+<article class="card">
+  <a href="{{ item.url | relative_url }}">
+    {% if item.img %}<img src="{{ site.baseurl }}/assets/img/{{ item.img }}" alt="">{% endif %}
+    <div>
+      <small>{{ item.tags | first | escape }}</small>
+      <h2>{{ item.title | escape }}</h2>
+      <p>{{ item.description | default: item.excerpt | strip_html | truncatewords: 24 | escape }}</p>
+      <time>{{ item.date | date: '%b %d, %Y' }}</time>
+    </div>
+  </a>
+</article>

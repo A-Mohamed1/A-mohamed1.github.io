@@ -1,0 +1,10 @@
+---
+layout: main
+title: Projects
+permalink: /projects/
+---
+<h1>All projects</h1>
+{% assign by_title = site.posts | sort: 'title' %}
+{% for item in by_title %}
+  {% unless item.title == 'About Me' %}{% include card.html %}{% endunless %}
+{% endfor %}

@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: "2026-01-24T21:24Z"
 title: Aircraft Pitch Control System Design and Analysis
 date: 2026-01-01 00:00:00 +0300
 description: Modeling, stability analysis, and PID control design for an aircraft's longitudinal dynamics.
