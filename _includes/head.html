@@ -1,6 +1,6 @@
 <head>
 	<meta charset="utf-8">
-	<title>{% if page.title %}{{ page.title | escape }} · {{ site.author }}{% else %}{{ site.author }} · Aerospace Engineering{% endif %}</title>
+	<title>{% if page.title %}{{ page.title | escape }} · {{ site.author }}{% else %}{{ site.author }} | Aerospace Engineer{% endif %}</title>
 
   <!-- Edit site and author settings in `_config.yml` to make the social details your own -->
 
@@ -69,10 +69,10 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta property="og:image" content="">
-	<link rel="shortcut icon" href="{{ "/assets/img/favicon/favicon.ico" | prepend: site.baseurl }}" type="image/x-icon">
-	<link rel="apple-touch-icon" href="{{ "/assets/img/favicon/apple-touch-icon.png" | prepend: site.baseurl }}">
-	<link rel="apple-touch-icon" sizes="72x72" href="{{ "/assets/img/favicon/apple-touch-icon-72x72.png" | prepend: site.baseurl }}">
-	<link rel="apple-touch-icon" sizes="144x144" href="{{ "/assets/img/favicon/apple-touch-icon-144x144.png" | prepend: site.baseurl }}">
+
+  <link rel="icon" type="image/png" href="{{ '/assets/img/favicon/aircraft.png' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/assets/img/favicon/aircraft.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/favicon/aircraft.png' | relative_url }}">
 	<!-- Chrome, Firefox OS and Opera -->
 	<meta name="theme-color" content="#fafafa">
 	<!-- Windows Phone -->
