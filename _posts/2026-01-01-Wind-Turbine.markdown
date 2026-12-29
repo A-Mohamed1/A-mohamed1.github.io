@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: "2026-01-24T21:02Z"
 title: S823 Wind Turbine Blade Design and Analysis
 date: 2026-01-01 00:00:00 +0300
 description: Integrated analytical and computational study of a HAWT blade designed around the S823 airfoil using QBlade and ANSYS.

@@ -1,9 +1,11 @@
 ---
 layout: post
+updated: "2026-01-24T19:55Z"
 title: Automobile Active Suspension System Control
 date: 2026-01-1 00:00:00 +0300
 img: Quarter-car-model.png
-tags:
+tags: [Control Systems, MATLAB, SIMULINK]
+description: A quarter-car model for comparing passive suspension with active feedback control.
 ---
 
 ## Project Overview

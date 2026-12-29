@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: "2026-01-24T20:47Z"
 title: Multi-DOF Robotic Manipulator Project
 date: 2026-01-01 00:00:00 +0300
 description: A complete engineering lifecycle of a Multi-DOF robotic manipulator from modeling to physical prototype.

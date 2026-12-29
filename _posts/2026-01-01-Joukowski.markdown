@@ -1,5 +1,6 @@
 ---
 layout: post
+updated: "2026-01-24T21:31Z"
 title: Flow Simulation over a Joukowski Airfoil
 date: 2026-01-01 00:00:00 +0300
 description: Aerodynamic analysis and potential flow simulation of a Joukowski airfoil using MATLAB, exploring lift, moment, and pressure distribution.
