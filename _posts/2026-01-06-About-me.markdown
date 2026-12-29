@@ -34,8 +34,15 @@ pinned: true
 
   <h2 id="leadership">FlyTEC-ZC</h2>
   <p class="bio-meta">Co-Founder &amp; President · February 2026–present</p>
-  <p>I co-wrote FlyTEC’s bylaws and now supervise 28 students across seven Design–Build–Fly teams. I also led the control team and served as vice team leader for the 2026 ICMTC Fixed Wing Challenge.</p>
+  <p>I co-wrote FlyTEC’s bylaws and now supervise 28 students across seven Design–Build–Fly teams.</p>
   <a class="ft-link" href="/flytec/">View my FlyTEC experience →</a>
+
+  <div class="bio-entry">
+    <h3 id="icmtc">ICMTC 2026 · Fixed Wing Challenge</h3>
+    <p class="bio-meta">Vice Team Leader &amp; Head of Control Systems · March–July 2026</p>
+    <p>I led FlyTEC’s five-person control team as we mapped out the steps needed for autonomous flight. We studied how to configure PX4 on a Pixhawk flight controller, connect sensors and set up telemetry. I also helped coordinate deadlines with the mechanical and aerodynamics teams.</p>
+    <p><a href="/flytec/#icmtc">See the aircraft and our team’s competition results →</a></p>
+  </div>
 
   <h2 id="industry-experience">Industry experience</h2>
   <div class="bio-entry">
