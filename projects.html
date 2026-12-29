@@ -2,9 +2,26 @@
 layout: main
 title: Projects
 permalink: /projects/
+description: Browse engineering projects in flight control, aerodynamics, robotics, structures and propulsion by discipline or software.
 ---
-<h1>All projects</h1>
-{% assign by_title = site.posts | sort: 'title' %}
-{% for item in by_title %}
-  {% unless item.title == 'About Me' %}{% include card.html %}{% endunless %}
-{% endfor %}
+<h1>Engineering projects</h1>
+{% assign items = site.posts | where: 'layout', 'post' | sort: 'title' %}
+{% assign disciplines = items | map: 'discipline' | uniq | sort %}
+{% assign tools = '' | split: ',' %}
+{% for item in items %}{% assign tools = tools | concat: item.tools %}{% endfor %}
+{% assign tools = tools | uniq | sort %}
+<form class="filters" hidden>
+  <label>Discipline
+    <select name="discipline"><option value="">All disciplines</option>
+      {% for field in disciplines %}<option>{{ field | escape }}</option>{% endfor %}
+    </select>
+  </label>
+  <label>Software
+    <select name="tool"><option value="">All software</option>
+      {% for tool in tools %}<option>{{ tool | escape }}</option>{% endfor %}
+    </select>
+  </label>
+  <button type="reset">Reset filters</button>
+  <output aria-live="polite"></output>
+</form>
+{% for item in items %}{% include card.html %}{% endfor %}

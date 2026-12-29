@@ -1,5 +1,7 @@
 ---
 layout: post
+discipline: Propulsion
+tools: [MATLAB]
 updated: "2026-02-07T15:18Z"
 title: Design and Analysis of a Cold Gas Rocket Engine
 date: 2026-01-01 13:32:20 +0300
@@ -70,12 +72,14 @@ This analytical approach enabled a detailed understanding of how initial conditi
 The tank is modeled as a lumped control volume undergoing an **isentropic expansion**. Pressure and temperature are updated at each time step based on changes in gas density:
 
 **Pressure update:**
+
 $$
 P_{\text{tank}}^{n+1} = P_{\text{tank}}^{n}
 \left( \frac{\rho_{\text{new}}}{\rho_{\text{old}}} \right)^{\gamma}
 $$
 
 **Temperature update:**
+
 $$
 T_{\text{tank}}^{n+1} = T_{\text{tank}}^{n}
 \left( \frac{\rho_{\text{new}}}{\rho_{\text{old}}} \right)^{\gamma - 1}
@@ -97,9 +101,9 @@ P_0 A^*
 $$
 
 where:
-- $P_0$ is the stagnation pressure  
-- $T_0$ is the stagnation temperature  
-- $A^*$ is the throat area  
+- $$P_0$$ is the stagnation pressure  
+- $$T_0$$ is the stagnation temperature  
+- $$A^*$$ is the throat area  
 
 ---
 
@@ -168,7 +172,7 @@ $$
 
 ### 6. Combustor Geometry Design
 
-To ensure efficient heat addition, the combustor is designed to operate at a **low inlet Mach number** $(M_c = 0.1)$.
+To ensure efficient heat addition, the combustor is designed to operate at a **low inlet Mach number** $$(M_c = 0.1)$$.
 
 The required combustor area is:
 
@@ -190,3 +194,4 @@ The corresponding combustor diameter is:
 $$
 D_c = \sqrt{\frac{4 A_c}{\pi}}
 $$
+

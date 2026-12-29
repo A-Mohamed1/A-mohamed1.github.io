@@ -1,11 +1,62 @@
 ---
 layout: main
+wide: true
 ---
-<h1>Engineering projects</h1>
-{% for item in paginator.posts %}
-  {% unless item.title == 'About Me' %}{% include card.html %}{% endunless %}
-{% endfor %}
-<nav class="pages">
-{% if paginator.previous_page %}<a href="{{ paginator.previous_page_path | relative_url }}">← Newer</a>{% endif %}
-{% if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">Older →</a>{% endif %}
-</nav>
+{% include cv-url.html %}
+<div class="academic">
+  <header class="intro">
+    <div>
+      <p class="eyebrow">Aerospace engineering · Zewail City</p>
+      <h1>Abdelrahman<br>Mohamed Sayed</h1>
+      <p class="intro-copy">I study flight dynamics and aircraft control, with a focus on how onboard sensors can help detect faults in UAVs.</p>
+      <p class="seeking">Seeking a master’s position for 2027</p>
+      <div class="actions">
+        <a class="primary" href="/research/">Explore research →</a>
+        {% if cv_url %}<a href="{{ cv_url | escape }}" target="_blank" rel="noopener">View CV</a>{% endif %}
+        <a href="mailto:{{ site.social-email }}">Email me</a>
+      </div>
+    </div>
+    {% include aircraft.html %}
+  </header>
+  <div class="home-block">
+    <div class="line-title"><h2>Featured projects</h2><a href="/projects/">All projects →</a></div>
+    <div class="highlights">
+      {% assign featured = site.posts | where_exp: 'post', 'post.featured != nil' | sort: 'featured' %}
+      {% for post in featured %}
+      <a href="{{ post.url | relative_url }}">
+        <div class="thumb"><img src="{{ site.baseurl }}/assets/img/{{ post.img }}" alt=""></div>
+        <div class="feature-copy">
+          <small>{{ post.discipline }}</small>
+          <h3>{{ post.short_title }}</h3>
+          <p>{{ post.highlight }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="home-block">
+    <div class="line-title"><h2>Research interests</h2><a href="/research/">Research experience →</a></div>
+    <div class="work-list">
+      <a href="/research/#faults"><strong>UAV fault detection</strong><span>Classifying propeller faults from inertial measurements at NUST.</span></a>
+      <a href="/research/#flow"><strong>Aerodynamic flow control</strong><span>Studying how electrode geometry affects plasma actuators at Zewail City.</span></a>
+      <a href="/research/#eaglatross"><strong>Bio-inspired flight</strong><span>Exploring how wing configuration might influence power demand and aircraft handling.</span></a>
+    </div>
+  </div>
+  <div class="home-block club-preview">
+    <img src="/assets/img/flytec-field.jpg" loading="lazy" alt="FlyTEC students checking their aircraft on the airfield">
+    <div>
+      <p class="eyebrow">Leadership</p>
+      <h2>Co-founding FlyTEC</h2>
+      <p>At Zewail City, I supervise 28 students across seven Design–Build–Fly teams and coordinate their lab schedules, budgets and component purchases.</p>
+      <a href="/flytec/">My role at FlyTEC →</a>
+    </div>
+  </div>
+  <div class="home-block">
+    <div class="line-title"><h2>Recent updates</h2><a href="/experience/">Full timeline →</a></div>
+    <ul class="news">
+      <li><time datetime="2026-11">Nov 2026</time><a href="/flytec/#dbf">Our seven DBF teams began manufacturing their aircraft.</a></li>
+      <li><time datetime="2026-08">Aug 2026</time><a href="/research/#faults">I completed my research internship at NUST in Islamabad.</a></li>
+      <li><time datetime="2026-07">Jul 2026</time><a href="/flytec/#icmtc">FlyTEC took part in the ICMTC Fixed Wing Challenge in Cairo.</a></li>
+    </ul>
+  </div>
+</div>

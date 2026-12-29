@@ -1,5 +1,7 @@
 ---
 layout: post
+discipline: Vehicle control
+tools: [MATLAB, Simulink]
 updated: "2026-01-24T19:55Z"
 title: Automobile Active Suspension System Control
 date: 2026-01-1 00:00:00 +0300
@@ -26,10 +28,10 @@ The vehicle dynamics are represented using a **two-degree-of-freedom (2-DOF) lin
   <img src="{{ site.baseurl }}/assets/img/Quarter-car-model.png" width="65%">
 </p>
 
-- **Sprung Mass ($m_1$):** Represents the vehicle body and passenger load  
-- **Unsprung Mass ($m_2$):** Represents the wheel and tire assembly  
-- **Actuator ($u$):** Hydraulic or electromagnetic actuator generating control force  
-- **Road Disturbance ($w$):** External input representing road irregularities  
+- **Sprung Mass ($$m_1$$):** Represents the vehicle body and passenger load  
+- **Unsprung Mass ($$m_2$$):** Represents the wheel and tire assembly  
+- **Actuator ($$u$$):** Hydraulic or electromagnetic actuator generating control force  
+- **Road Disturbance ($$w$$):** External input representing road irregularities  
 
 The equations of motion are derived using **Newton’s Second Law** and later converted into a **state-space representation** to enable advanced control design.
 
@@ -50,7 +52,7 @@ Before controller synthesis, the system’s fundamental properties were analyzed
   The observability matrix also achieved **Rank = 4**, ensuring that all internal states can be reconstructed from measured outputs.
 
 - **Open-Loop Stability:**  
-  Eigenvalue analysis of the state matrix $A$ showed all eigenvalues with **negative real parts**, indicating an inherently stable open-loop system.
+  Eigenvalue analysis of the state matrix $$A$$ showed all eigenvalues with **negative real parts**, indicating an inherently stable open-loop system.
 
 <p align="center">
   <img src="{{ site.baseurl }}/assets/img/State-space.png" width="75%">
@@ -60,16 +62,15 @@ Before controller synthesis, the system’s fundamental properties were analyzed
 
 ## Control Strategies
 
-Three control approaches were designed and evaluated:
+The following feedback controllers were evaluated:
 
 - **State Feedback Controller:**  
   Designed using **pole placement**, achieving a settling time below **5 seconds**.
 
 - **Linear Quadratic Regulator (LQR):**  
   Optimized using **Bryson’s rule**, with weighting matrices  
-  $Q = \mathrm{diag}(10^6, 10^3, 10^4, 10^2)$  
+  $$Q = \mathrm{diag}(10^6, 10^3, 10^4, 10^2)$$  
   to strongly penalize body displacement while limiting actuator effort.
-
 
 ---
 

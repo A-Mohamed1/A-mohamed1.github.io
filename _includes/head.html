@@ -1,74 +1,58 @@
 <head>
-	<meta charset="utf-8">
-	<title>{% if page.title %}{{ page.title | escape }} · {{ site.author }}{% else %}{{ site.author }} | Aerospace Engineer{% endif %}</title>
-
-  <!-- Edit site and author settings in `_config.yml` to make the social details your own -->
-
-    <meta content="{{ site.title }}" property="og:site_name">
-  {% if page.title %}
-    <meta content="{{ page.title }}" property="og:title">
-  {% else %}
-    <meta content="{{ site.title }}" property="og:title">
+  <meta charset="utf-8">
+  {% capture page_title %}{% if page.title %}{{ page.title }} · {{ site.author }}{% else %}{{ site.title }}{% endif %}{% endcapture %}
+  {% assign summary = page.description | default: site.description | strip_html | normalize_whitespace %}
+  {% assign canonical = page.url | absolute_url %}
+  {% assign image_name = page.img | default: site.author-img %}
+  {% assign image_url = image_name | prepend: '/assets/img/' | absolute_url %}
+  {% assign person = '/About-me/#person' | absolute_url %}
+  <title>{{ page_title | escape }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ summary | escape }}">
+  <meta name="author" content="Abdelrahman Mohamed Sayed">
+  <link rel="canonical" href="{{ canonical | escape }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:site_name" content="{{ site.author | escape }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ summary | escape }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
+  <meta property="og:image" content="{{ image_url | escape }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ page_title | escape }}">
+  <meta name="twitter:description" content="{{ summary | escape }}">
+  <meta name="twitter:image" content="{{ image_url | escape }}">
+  {% if page.layout == 'post' %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:author" content="{{ '/About-me/' | absolute_url }}">
   {% endif %}
-  {% if page.title %}
-    <meta content="article" property="og:type">
-  {% else %}
-    <meta content="website" property="og:type">
-  {% endif %}
-  {% if page.description %}
-    <meta content="{{ page.description }}" property="og:description">
-  {% else %}
-    <meta content="{{ site.description }}" property="og:description">
-  {% endif %}
-  {% if page.url %}
-    <meta content="{{ site.url }}{{ page.url }}" property="og:url">
-  {% endif %}
-  {% if page.date %}
-    <meta content="{{ page.date | date_to_xmlschema }}" property="article:published_time">
-    <meta content="{{ site.url }}/about/" property="article:author">
-  {% endif %}
-  {% if page.img %}
-    <meta content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ page.img }}" property="og:image">
-  {% else %}
-    <meta content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ site.author-img }}" property="og:image">
-  {% endif %}
-  {% if page.categories %}
-    {% for category in page.categories limit:1 %}
-    <meta content="{{ category }}" property="article:section">
-    {% endfor %}
-  {% endif %}
-  {% if page.tags %}
-    {% for tag in page.tags %}
-    <meta content="{{ tag }}" property="article:tag">
-    {% endfor %}
-  {% endif %}
-
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:site" content="@{{ site.site-twitter }}">
-    <meta name="twitter:creator" content="@{{ site.social-twitter }}">
-  {% if page.title %}
-    <meta name="twitter:title" content="{{ page.title }}">
-  {% else %}
-    <meta name="twitter:title" content="{{ site.title }}">
-  {% endif %}
-  {% if page.url %}
-    <meta name="twitter:url" content="{{ site.url }}{{ page.url }}">
-  {% endif %}
-  {% if page.description %}
-    <meta name="twitter:description" content="{{ page.description }}">
-  {% else %}
-    <meta name="twitter:description" content="{{ site.description }}">
-  {% endif %}
-  {% if page.img %}
-    <meta name="twitter:image:src" content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ page.img }}">
-  {% else %}
-    <meta name="twitter:image:src" content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ site.author-img }}">
-  {% endif %}
-
-	<meta name="description" content="{{ page.description }}">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta property="og:image" content="">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": {{ person | jsonify }},
+        "name": "Abdelrahman Mohamed Sayed",
+        "url": {{ '/' | absolute_url | jsonify }},
+        "image": {{ site.author-img | prepend: '/assets/img/' | absolute_url | jsonify }},
+        "jobTitle": "Aerospace Engineering Student",
+        "affiliation": {"@type":"CollegeOrUniversity","name":"University of Science and Technology at Zewail City"},
+        "knowsAbout": ["Flight dynamics", "Aircraft control", "UAV fault detection", "Aerodynamics"],
+        "sameAs": [{{ site.social-linkedin | prepend: 'https://www.linkedin.com/in/' | jsonify }}, {{ site.social-github | prepend: 'https://github.com/' | jsonify }}]
+      },
+      {
+        "@type": "{% if page.url == '/About-me/' %}ProfilePage{% elsif page.layout == 'post' %}TechArticle{% elsif page.url == '/projects/' %}CollectionPage{% else %}WebPage{% endif %}",
+        {% if page.url == '/About-me/' %}"mainEntity": {"@id": {{ person | jsonify }}},{% endif %}
+        {% if page.layout == 'post' %}"headline": {{ page.title | jsonify }}, "datePublished": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
+        "name": {{ page_title | jsonify }},
+        "url": {{ canonical | jsonify }},
+        "description": {{ summary | jsonify }},
+        "image": {{ image_url | jsonify }},
+        "author": {"@id": {{ person | jsonify }}}
+      }
+    ]
+  }
+  </script>
 
   <link rel="icon" type="image/png" href="{{ '/assets/img/favicon/aircraft.png' | relative_url }}">
   <link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/assets/img/favicon/aircraft.svg' | relative_url }}">

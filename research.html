@@ -1,0 +1,38 @@
+---
+layout: main
+title: Research
+permalink: /research/
+portfolio_search: true
+description: Research on UAV propeller fault detection at NUST and plasma actuators at Zewail City, with interests in flight dynamics and bio-inspired aircraft.
+---
+<article class="bio wrap-content scholarly">
+  <header>
+    <p class="bio-label">Flight dynamics &amp; control</p>
+    <h1>Research</h1>
+    <p class="bio-lead">How can an aircraft sense a change in its own behavior and respond to it?</p>
+    <p>That question connects my work on UAV propeller faults with my interest in flight dynamics, guidance, navigation and control. I’m looking for a master’s research group for 2027 where I can study how aircraft respond to faults and changing flight conditions.</p>
+    <div class="bio-links"><a href="mailto:{{ site.social-email }}?subject=Graduate%20research%20in%20flight%20dynamics">Discuss research →</a><a href="/experience/#skills">Technical skills</a></div>
+  </header>
+
+  <h2 id="faults">UAV propeller fault detection</h2>
+  <p class="bio-meta">Research intern · July–August 2026 · 100 hours</p>
+  <p><strong>National University of Sciences and Technology (NUST)</strong><br>Islamabad, Pakistan</p>
+  <p>Can a quadrotor’s inertial measurement unit (IMU) reveal a propeller fault? I studied this as a time-series classification problem. Each sensor reading describes an instant, while a sequence captures changes in the aircraft’s motion.</p>
+  <div class="method-flow" aria-label="Classification workflow">
+    <span>IMU readings</span><b aria-hidden="true">→</b><span>BiLSTM model</span><b aria-hidden="true">→</b><span>Fault class</span>
+  </div>
+  <p>I reviewed and implemented a bidirectional long short-term memory (BiLSTM) model to detect and classify propeller faults. It processes each recorded sequence in both directions, so the model can use the readings before and after a given sample.</p>
+  <p><strong>Question for future work.</strong> How much data would a controller need to collect before it could reliably identify a fault in flight?</p>
+
+  <h2 id="flow">Plasma actuators for flow control</h2>
+  <p class="bio-meta">Research participant · Zewail City · August–September 2025</p>
+  <p>Plasma actuators can influence the air moving along a surface without moving mechanical parts. I investigated how the geometry of the electrodes affected actuator performance, using both simulations and laboratory tests.</p>
+  <p>This work raised a question I’d like to pursue in flight mechanics. How do changes in local airflow translate into changes in the forces and moments acting on an aircraft?</p>
+  <a href="/Joukowski/">Related project · Flow over a Joukowski airfoil →</a>
+
+  <h2 id="eaglatross">EaglAtross</h2>
+  <p class="bio-meta">Research concept · Bio-inspired UAV design</p>
+  <p>I’m exploring a design question inspired by eagles and albatrosses. Could a UAV adapt its wing configuration for maneuvering and efficient gliding while keeping power demand low?</p>
+  <p>I would compare configurations under the same flight conditions, looking at power required, stability and control response. The aim is to understand where a change in wing shape might justify the added weight and complexity.</p>
+  <div class="bio-links"><a href="/aircraft-pitch-system/">Aircraft pitch control →</a><a href="/projects/">All projects →</a></div>
+</article>

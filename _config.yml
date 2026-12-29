@@ -1,8 +1,6 @@
-title: Hello, I'm Abdelrahman Mohamed
-description: >
-  My name is Abdelrahman Mohamed. I am an aerospace engineering student
-  at the University of Science and Technology at zewailcity.
-
+title: Abdelrahman Mohamed | Aerospace Engineer
+description: >-
+  Aerospace engineering student at Zewail City studying flight dynamics, aircraft control and UAV fault detection. Explore my research, engineering projects and FlyTEC leadership.
 
 permalink: ':title/'
 baseurl: ""
@@ -22,11 +20,8 @@ social-email: s-abdelrahman.sayed@zewailcity.edu.eg
 markdown: kramdown
 plugins:
   - jekyll-sitemap
-  - jekyll-paginate
   - jemoji
 
-paginate: 8
-paginate_path: "/page/:num"
 
 exclude:
   - node_modules
