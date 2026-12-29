@@ -1,6 +1,6 @@
 ---
 layout: main
-updated: "2026-12-29T15:00Z"
+updated: "2026-12-29T15:40Z"
 title: "About Me"
 date: 2026-01-06 13:32:20 +0300
 description: Abdelrahman Mohamed Sayed studies aerospace engineering at Zewail City and works on flight dynamics, UAV control and propeller fault detection.
@@ -40,7 +40,16 @@ pinned: true
   <h2 id="leadership">Leading FlyTEC</h2>
   <p class="bio-meta">President · February 2026–present</p>
   <p>I lead <a href="https://flytec.pybasetech.com/">FlyTEC</a>, a student aerospace club with more than 20 active members. I work with the executive board to plan projects, coordinate with sponsors and university staff, and manage a budget of more than EGP 250,000.</p>
-  <p>I started our internal Design–Build–Fly program to give students a way to take an aircraft from an initial design through manufacturing and testing. More than 50 engineering students expressed interest in the program.</p>
+
+  <h3 id="dbf">Design–Build–Fly at Zewail City</h3>
+  <p>I launched and now lead <a href="https://flytec.pybasetech.com/dbf-zc">DBF-ZC</a>, FlyTEC’s internal aircraft design and flight competition. More than 50 students expressed interest. I supervise <strong>28 students across seven teams</strong>, each responsible for designing and building its own aircraft.</p>
+  <p>Our members produced <a href="https://www.youtube.com/channel/UC0lH7DRvbVcerpO7fU2woCw/playlists">more than 40 training videos</a> on aerodynamics, stability and flight dynamics, airframe design, propulsion and manufacturing. Students practiced aircraft design in XFLR5, then worked in teams to develop and submit their designs for review. In November 2026, the teams moved into the lab to manufacture and assemble their aircraft.</p>
+  <ul class="bio-duties">
+    <li><strong>Team supervision.</strong> I set the program timeline, define milestones for each phase and review each team’s progress from design through assembly and preparation for flight testing.</li>
+    <li><strong>Lab management.</strong> I manage the teams’ lab schedule, arrange access and supervision with university staff, and coordinate fabrication requests with the lab engineers.</li>
+    <li><strong>Finance and procurement.</strong> I manage the program budget, track spending and purchase aircraft components. I prepare the required paperwork and follow up with the university’s Procurement Department on orders and approvals.</li>
+  </ul>
+  <p class="bio-event">We’re planning the <a href="https://flytec.pybasetech.com/fly-off">DBF-ZC Fly-Off &amp; Airshow</a> for <strong>March 2027</strong>, subject to flight clearance. The program will feature student flight demonstrations at Zewail City, guest talks and an awards ceremony.</p>
 
   <h2 id="projects">Selected projects</h2>
   <ul class="bio-projects">
@@ -50,5 +59,21 @@ pinned: true
   </ul>
 
   <h2 id="teaching">Teaching and outreach</h2>
-  <p>I taught Python, C++ and robotics to young learners at Mindvalley and supported introductory Python classes as a junior teaching assistant at Zewail City. At the 2024 NASA Space Apps Challenge in Cairo, I led the team that built <a href="https://rozenverse.netlify.app/">Rozenverse</a>, an interactive guide to the solar system.</p>
+  <ul class="bio-outreach">
+    <li>
+      <strong>NASA International Space Apps Challenge</strong>
+      <span class="bio-meta">Hackathon participant, team leader and video editor · Cairo, 2024</span>
+      I led a multidisciplinary team in building <a href="https://rozenverse.netlify.app/">RozenVerse</a>, an interactive guide to the solar system, and edited the video we used to present it.
+    </li>
+    <li>
+      <strong>Programming and robotics instructor · Mindvalley</strong>
+      <span class="bio-meta">Part-time · July–September 2023 and July–November 2025</span>
+      I taught young learners Python and C++ and guided them through hands-on robotics projects with LEGO EV3 and WeDo.
+    </li>
+    <li>
+      <strong>Junior teaching assistant · Zewail City</strong>
+      <span class="bio-meta">Introductory Python · Summer 2023</span>
+      I helped students break problems into steps, debug their code and understand core programming concepts.
+    </li>
+  </ul>
 </article>

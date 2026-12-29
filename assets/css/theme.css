@@ -621,3 +621,11 @@ dialog::backdrop {
 .bio-projects { padding: 0; list-style: none; }
 .bio-projects li { border-top: 1px solid var(--line); padding: 15px 0; }
 .bio-projects a { font-weight: 600; }
+
+.bio #dbf { margin-top: 26px; font: bold 22px/1.3 Georgia, serif; }
+.bio-duties, .bio-outreach { padding-left: 1.25em; }
+.bio-duties li, .bio-outreach li { margin: 0 0 14px; padding-left: 4px; }
+.bio-duties li::marker, .bio-outreach li::marker { color: var(--accent); }
+.bio-event { border-left: 2px solid var(--accent); padding-left: 18px; }
+.bio-outreach strong { display: block; }
+.bio-outreach .bio-meta { display: block; margin: 2px 0 6px; }
