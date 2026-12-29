@@ -1,6 +1,6 @@
 ---
 layout: main
-updated: "2026-12-29T15:40Z"
+updated: "2026-12-29T15:45Z"
 title: "About Me"
 date: 2026-01-06 13:32:20 +0300
 description: Abdelrahman Mohamed Sayed studies aerospace engineering at Zewail City and works on flight dynamics, UAV control and propeller fault detection.
@@ -50,6 +50,16 @@ pinned: true
     <li><strong>Finance and procurement.</strong> I manage the program budget, track spending and purchase aircraft components. I prepare the required paperwork and follow up with the university’s Procurement Department on orders and approvals.</li>
   </ul>
   <p class="bio-event">We’re planning the <a href="https://flytec.pybasetech.com/fly-off">DBF-ZC Fly-Off &amp; Airshow</a> for <strong>March 2027</strong>, subject to flight clearance. The program will feature student flight demonstrations at Zewail City, guest talks and an awards ceremony.</p>
+
+  <h2 id="industry-experience">Industry experience</h2>
+  <div class="bio-entry">
+    <p class="bio-meta">July–September 2025 · Fire Division</p>
+    <h3>Engineering Intern · Alliance International Group</h3>
+    <ul class="bio-duties">
+      <li>I assisted with technical operations and logistics for fire protection systems and equipment.</li>
+      <li>I prepared technical data sheets for pressure-reducing valves, pressure relief valves, post indicator valves and Y-strainers.</li>
+    </ul>
+  </div>
 
   <h2 id="projects">Selected projects</h2>
   <ul class="bio-projects">
